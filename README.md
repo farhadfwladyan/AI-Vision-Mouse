@@ -40,7 +40,7 @@
 
 
  📥 Download (Windows EXE)
-No Python installation required! Download the ready-to-run executable from the [Releases Page](https://github.com/YOUR_USERNAME/AI-Vision-Mouse/releases).
+No Python installation required! Download the ready-to-run executable from the [Releases Page](https://github.com/farhadfwladyan/AI-Vision-Mouse/releases/tag/v2.0.0).
 
 
  🛠️ Run from Source
