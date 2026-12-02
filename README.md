@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.png" alt="ZENIX Vision X Logo" width="160"/>
+  <img src="1.png" alt="ZENIX Vision X Logo" width="160"/>
   <h1>AI-Vision-Mouse (ZENIX Vision X v2.0)</h1>
   <p><b>Touchless AI Hand-Tracking Mouse & Volume Controller powered by OpenCV and MediaPipe</b></p>
 </div>
